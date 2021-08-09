@@ -1,10 +1,11 @@
 I'm excited to unveil some details about the brand new RTView.
 
 ## TL;DR:
-It is here **out-of-the-box**.
-Improved web page: new design, lightning-fast rendering.
-New configuration: now as simple as it can be.
-Easier start: one single CLI argument, no more static dir.
+
+1. It is here **out-of-the-box**.
+2. Improved web page: new design, lightning-fast rendering.
+3. New configuration: now as simple as it can be.
+4. Easier start: one single CLI argument, no more static dir.
 
 ## Out-of-the-box
 
@@ -15,9 +16,10 @@ That's why RTView is available out-of-the-box: you will have installed `cardano-
 ## Improved web page
 
 The new web page is here:
-Fewer control elements - better UX.
-New tab "Health" was added: node's health overview.
-Now UI works properly on small screens.
+
+1. Fewer control elements - better UX.
+2. New tab "Health" was added: node's health overview.
+3. Now UI works properly on small screens.
 
 This is how it looks like:
 
