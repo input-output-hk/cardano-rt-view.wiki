@@ -23,6 +23,8 @@ The new web page is here:
 
 This is how it looks like:
 
+
+
 ## Simpler configuration
 
 Since RTView is a part of `cardano-tracer`, it can be enabled by one single line in one configuration file. And this configuration file contains all the logging/monitoring-related settings in a straightforward form. Now it is as simple as it can be.
