@@ -27,11 +27,17 @@ By default, when `cardano-tracer` isn't connected to any nodes, the page is empt
 
 ![1](https://i.imgur.com/MVsYpXo.png)
 
+The default tab now is "Health": the most important information in one place:
+
 ![2](https://i.imgur.com/8OqChFQ.png)
+
+Each node's panel can be collapsed:
 
 ![3](https://i.imgur.com/uoUg931.png)
 
-![3](https://i.imgur.com/f5zh0Yj.png)
+Icons help reading parameters:
+
+![4](https://i.imgur.com/f5zh0Yj.png)
 
 ## Simpler configuration
 
