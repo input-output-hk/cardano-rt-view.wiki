@@ -25,6 +25,12 @@ This is how it looks like:
 
 ![1](https://i.imgur.com/MVsYpXo.png)
 
+![2](https://i.imgur.com/8OqChFQ.png)
+
+![3](https://i.imgur.com/uoUg931.png)
+
+![3](https://i.imgur.com/f5zh0Yj.png)
+
 ## Simpler configuration
 
 Since RTView is a part of `cardano-tracer`, it can be enabled by one single line in one configuration file. And this configuration file contains all the logging/monitoring-related settings in a straightforward form. Now it is as simple as it can be.
