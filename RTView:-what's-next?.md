@@ -23,7 +23,7 @@ The new web page is here:
 
 This is how it looks like:
 
-
+![1](https://i.imgur.com/MVsYpXo.png)
 
 ## Simpler configuration
 
