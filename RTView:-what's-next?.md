@@ -21,7 +21,9 @@ The new web page is here:
 2. New tab "Health" was added: node's health overview.
 3. Now UI works properly on small screens.
 
-This is how it looks like:
+Let me show you some screenshots.
+
+By default, when `cardano-tracer` isn't connected to any nodes, the page is empty:
 
 ![1](https://i.imgur.com/MVsYpXo.png)
 
