@@ -1,0 +1,32 @@
+I'm excited to unveil some details about the brand new RTView.
+
+## TL;DR:
+It is here **out-of-the-box**.
+Improved web page: new design, lightning-fast rendering.
+New configuration: now as simple as it can be.
+Easier start: one single CLI argument, no more static dir.
+
+## Out-of-the-box
+
+The new tracing infrastructure for the Cardano node is on the way. Now all the logging and monitoring features are moved from `cardano-node` to a separate application `cardano-tracer`. As a result, `cardano-node` has a simpler configuration and becomes more lightweight: it only forwards different information to `cardano-tracer`. And `cardano-tracer` handles this information in many ways: writes items in the log files, shows the web page with EKG metrics, etc. And since RTView is a monitoring service, now it is a part of `cardano-tracer` program too.
+
+That's why RTView is available out-of-the-box: you will have installed `cardano-tracer`, so just add one single line in its configuration - and RTView is here.
+
+## Improved web page
+
+The new web page is here:
+Fewer control elements - better UX.
+New tab "Health" was added: node's health overview.
+Now UI works properly on small screens.
+
+This is how it looks like:
+
+
+
+## Simpler configuration
+
+Since RTView is a part of `cardano-tracer`, it can be enabled by one single line in one configuration file. And this configuration file contains all the logging/monitoring-related settings in a straightforward form. Now it is as simple as it can be.
+
+## Easier start
+
+The previous version of RTView has a lot of CLI arguments, but now there is only one argument - a path to the configuration file. Moreover, there is no more separate directory for the static web content - all we need is now a part of RTView itself (or, more precisely, a part of the `cardano-tracer` program).
