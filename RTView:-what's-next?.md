@@ -15,29 +15,7 @@ That's why RTView is available out-of-the-box: you will have installed `cardano-
 
 ## Improved web page
 
-The new web page is here:
-
-1. Fewer control elements - better UX.
-2. New tab "Health" was added: node's health overview.
-3. Now UI works properly on small screens.
-
-Let me show you some screenshots.
-
-By default, when `cardano-tracer` isn't connected to any nodes, the page is empty:
-
-![1](https://i.imgur.com/MVsYpXo.png)
-
-The default tab now is "Health": the most important information in one place:
-
-![2](https://i.imgur.com/8OqChFQ.png)
-
-Each node's panel can be collapsed:
-
-![3](https://i.imgur.com/uoUg931.png)
-
-Icons help reading parameters:
-
-![4](https://i.imgur.com/f5zh0Yj.png)
+More Grafana-like design.
 
 ## Simpler configuration
 
