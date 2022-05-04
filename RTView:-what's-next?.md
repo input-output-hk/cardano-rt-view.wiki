@@ -15,7 +15,19 @@ That's why RTView is available out-of-the-box: you will have installed `cardano-
 
 ## Improved web page
 
-More Grafana-like design. The screenshots will be shown soon.
+More Grafana-like design. There are some screenshots:
+
+![one](https://user-images.githubusercontent.com/5082435/166672397-c310455a-8d3d-41e6-8b19-e48b345c92fc.png)
+
+![two](https://user-images.githubusercontent.com/5082435/166672548-3c458cc6-3c37-4888-88fb-6696bc19db9f.png)
+
+![three](https://user-images.githubusercontent.com/5082435/166672556-bfbbf71d-2ca9-43bc-9413-1404000ff0a9.png)
+
+![four](https://user-images.githubusercontent.com/5082435/166672570-4dcaeced-3d93-4193-a9ea-859a93a71c49.png)
+
+![five](https://user-images.githubusercontent.com/5082435/166672584-4f5523d3-777f-4eb0-8d1b-96f02b4b6abd.png)
+
+Please note that UI design is under active development now, some things can - and will! - be changed.
 
 ## Simpler configuration
 
