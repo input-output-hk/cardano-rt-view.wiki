@@ -27,6 +27,8 @@ More Grafana-like design. There are some screenshots:
 
 ![five](https://user-images.githubusercontent.com/5082435/166672584-4f5523d3-777f-4eb0-8d1b-96f02b4b6abd.png)
 
+![six](https://user-images.githubusercontent.com/5082435/166883475-8dcf93fb-b8cb-481e-a4a6-74936b411fb4.png)
+
 Please note that UI design is under active development now, some things can - and will! - be changed.
 
 ## Simpler configuration
